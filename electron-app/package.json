@@ -1,8 +1,8 @@
 {
   "name": "sri-hari-agencies-quotation",
-  "version": "1.0.7",
+  "version": "1.4.0",
   "description": "Quotation application for Sri Hari Agencies",
-  "main": "main.js",
+  "main": "src/main/main.js",
   "scripts": {
     "start": "electron .",
     "build": "electron-builder --win"
@@ -24,9 +24,9 @@
     ],
     "asar": false,
     "files": [
-      "main.js",
-      "preload.js",
-      "web/**/*"
+      "src/**/*",
+      "assets/**/*",
+      "libs/**/*"
     ],
     "win": {
       "target": [
