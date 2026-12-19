@@ -1,6 +1,6 @@
 {
   "name": "sri-hari-agencies-quotation",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "Quotation application for Sri Hari Agencies",
   "main": "src/main/main.js",
   "scripts": {
@@ -19,7 +19,7 @@
         "provider": "github",
         "owner": "MOKI1110",
         "repo": "sri-hari-desktop",
-        "releaseType": "release"
+        "releaseType": "draft"
       }
     ],
     "asar": false,
