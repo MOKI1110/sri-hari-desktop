@@ -1,6 +1,6 @@
 {
   "name": "sri-hari-agencies-quotation",
-  "version": "1.4.2",
+  "version": "1.6.0",
   "description": "Quotation application for Sri Hari Agencies",
   "main": "src/main/main.js",
   "scripts": {
